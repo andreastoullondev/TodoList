@@ -17,7 +17,7 @@ app.set('views', path.join(__dirname, '/views'));
 var tarefas = ['Arrumar o quarto', 'Ligar o carro'];
 
 app.post('/',(req,res)=>{
-    tarefas.push(req.body.tarefa)
+    tarefas.push(req.body.tarefa);// erro por que fica carregando só quando cancela insere 
 })
 
 app.get('/', (req,res)=>{
@@ -25,7 +25,7 @@ app.get('/', (req,res)=>{
     res.render('index',{tarefasList:tarefas});
 })
 
-app.get('/deletar/:id',(req, res)=>{
+app.get('/deletar/:id',(req, res)=>{ // Erro no delete
     tarefas = tarefas.filter(function(val,index){
         if(index != req.params.id){
             return val;
