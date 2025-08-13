@@ -1,0 +1,19 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: rgb(110, 110, 110);
+}
+
+.tarefas{
+    margin: 30px auto;
+    max-width: 700px;
+    background-color: rgb(192, 192, 192);
+    border-radius: 20px;
+    padding: 20px;
+    text-align: center;
+    font-size: 20px;
+}
